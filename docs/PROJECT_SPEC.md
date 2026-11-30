@@ -133,7 +133,7 @@ The implementation should provide a documented `.env.example` without real crede
 - `REQUEST_TIMEOUT_SECONDS`, `UPSTREAM_TIMEOUT_SECONDS`
 - `MAX_RETRIES_PER_PROVIDER`, `MAX_FALLBACKS`, `BACKOFF_BASE_SECONDS`, `BACKOFF_MAX_SECONDS`
 - `CIRCUIT_FAILURE_THRESHOLD`, `CIRCUIT_COOLDOWN_SECONDS`, `CIRCUIT_HALF_OPEN_MAX_CALLS`
-- `MAX_CONCURRENT_REQUESTS`, `MAX_CONCURRENT_PER_PROVIDER`, `MAX_REQUEST_BYTES`
+- `MAX_CONCURRENT_REQUESTS`, `MAX_CONCURRENT_PER_PROVIDER`, `MAX_REQUEST_BYTES`, `MAX_RESPONSE_BYTES`
 
 All settings must be typed, validated, and documented with safe defaults. Production startup must reject unsafe or contradictory settings.
 

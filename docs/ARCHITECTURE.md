@@ -113,7 +113,7 @@ An upstream non-retryable client response should not be exposed verbatim. Transl
 - Set finite connection, read, write, and pool timeouts for HTTPX; set an overall service deadline independent of individual attempt timeouts.
 - Use a reusable `httpx.AsyncClient` per application lifecycle rather than creating a client for every request.
 - Bound total concurrent requests and per-provider active requests. Return 503 with a retry hint when admission cannot occur within the short admission budget.
-- Bound retries, fallbacks, request size, response size, and `Retry-After`; no unbounded loops or sleeps.
+- Bound retries, fallbacks, request size, streamed upstream response size, and `Retry-After`; no unbounded loops or sleeps.
 - Use process-local breaker state and make that scope explicit in docs/health output.
 - Inject clock, sleep, and random functions into resilience policy for deterministic tests.
 - Close async clients cleanly during FastAPI lifespan shutdown.
